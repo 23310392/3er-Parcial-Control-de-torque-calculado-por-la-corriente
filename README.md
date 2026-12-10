@@ -1,0 +1,1 @@
+# 3er-Parcial-Control-de-torque-calculado-por-la-corriente
